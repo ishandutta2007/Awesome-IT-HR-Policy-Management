@@ -71,64 +71,64 @@ The global Governance, Risk, and Compliance (GRC) software market is valued at r
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[AppFlowy (`AppFlowy-IO/AppFlowy`)](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
+- **[AppFlowy (`AppFlowy-IO/AppFlowy`)](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub_Stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
   AGPL-3.0 open-source Notion alternative with self-hosted workspaces, databases, and mobile/desktop apps for maintaining team SOPs and onboarding playbooks.
 
-- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline (`outline/outline`)](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   BSL-1.1 modern, fast team knowledge base and wiki (Notion/Confluence alternative) featuring SSO/OIDC login, granular permissions, version history, and structured HR/IT handbooks.
 
-- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
+- **[Keycloak (`keycloak/keycloak`)](https://github.com/keycloak/keycloak)** [![GitHub_Stars](https://img.shields.io/github/stars/keycloak/keycloak?style=social&color=white)](https://github.com/keycloak/keycloak/stargazers)  
   Apache-2.0 open-source Identity and Access Management (IAM) solution enforcing centralized SSO, RBAC, and authentication policies across internal HR and IT portals.
 
-- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
+- **[Nextcloud Hub (`nextcloud/server`)](https://github.com/nextcloud/server)** [![GitHub_Stars](https://img.shields.io/github/stars/nextcloud/server?style=social&color=white)](https://github.com/nextcloud/server/stargazers)  
   AGPL-3.0 self-hosted content collaboration platform offering Nextcloud Collectives (team handbooks), Tables, Deck, and integrated PDF signing for internal IT/HR governance.
 
-- **[Wiki.js (`requarks/wiki`)](https://github.com/requarks/wiki)** [![GitHub stars](https://img.shields.io/github/stars/requarks/wiki?style=social&color=white)](https://github.com/requarks/wiki/stargazers)  
+- **[Wiki.js (`requarks/wiki`)](https://github.com/requarks/wiki)** [![GitHub_Stars](https://img.shields.io/github/stars/requarks/wiki?style=social&color=white)](https://github.com/requarks/wiki/stargazers)  
   AGPL-3.0 modern, extensible open-source wiki engine built on Node.js supporting Git-backed policy version control, SAML/OIDC SSO, granular access rules, and Markdown editing.
 
-- **[Docmost (`docmost/docmost`)](https://github.com/docmost/docmost)** [![GitHub stars](https://img.shields.io/github/stars/docmost/docmost?style=social&color=white)](https://github.com/docmost/docmost/stargazers)  
+- **[Docmost (`docmost/docmost`)](https://github.com/docmost/docmost)** [![GitHub_Stars](https://img.shields.io/github/stars/docmost/docmost?style=social&color=white)](https://github.com/docmost/docmost/stargazers)  
   AGPL-3.0 open-source collaborative wiki and documentation platform offering real-time multiplayer editing, isolated IT/HR spaces, diagrams, and internal policy portals.
 
-- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
+- **[DocuSeal (`docusealco/docuseal`)](https://github.com/docusealco/docuseal)** [![GitHub_Stars](https://img.shields.io/github/stars/docusealco/docuseal?style=social&color=white)](https://github.com/docusealco/docuseal/stargazers)  
   AGPL-3.0 open-source document signing and form completion platform enabling HR and IT teams to distribute policies and collect legally binding employee e-signatures.
 
-- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack (`BookStackApp/BookStack`)](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   MIT-licensed self-hosted documentation and policy platform organizing employee handbooks and IT SOPs into intuitive Books, Chapters, and Pages with RBAC and audit logs.
 
-- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+- **[Wazuh (`wazuh/wazuh`)](https://github.com/wazuh/wazuh)** [![GitHub_Stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
   GPL-2.0 open-source security monitoring and XDR/SIEM platform providing automated compliance checks (PCI DSS, GDPR, HIPAA, NIST) and endpoint policy enforcement.
 
-- **[GoPhish (`gophish/gophish`)](https://github.com/gophish/gophish)** [![GitHub stars](https://img.shields.io/github/stars/gophish/gophish?style=social&color=white)](https://github.com/gophish/gophish/stargazers)  
+- **[GoPhish (`gophish/gophish`)](https://github.com/gophish/gophish)** [![GitHub_Stars](https://img.shields.io/github/stars/gophish/gophish?style=social&color=white)](https://github.com/gophish/gophish/stargazers)  
   MIT-licensed open-source phishing simulation and security awareness training framework helping IT and HR teams measure employee adherence to security policies.
 
-- **[Open Policy Agent - OPA (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** [![GitHub stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
+- **[Open Policy Agent - OPA (`open-policy-agent/opa`)](https://github.com/open-policy-agent/opa)** [![GitHub_Stars](https://img.shields.io/github/stars/open-policy-agent/opa?style=social&color=white)](https://github.com/open-policy-agent/opa/stargazers)  
   CNCF graduated Policy-as-Code engine translating written IT security and access policies into automated, enforceable Rego rules across cloud infrastructure, Kubernetes, and APIs.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 100% open-source HR and payroll suite supporting employee onboarding checklists, company policy distributions, leave/expense policies, and self-service portals.
 
-- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
+- **[Fleet (`fleetdm/fleet`)](https://github.com/fleetdm/fleet)** [![GitHub_Stars](https://img.shields.io/github/stars/fleetdm/fleet?style=social&color=white)](https://github.com/fleetdm/fleet/stargazers)  
   MIT-licensed open-source device management and osquery telemetry platform enforcing IT endpoint policies (disk encryption, OS patching, screen lock, MDM profiles) across employee devices.
 
-- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
+- **[GLPI (`glpi-project/glpi`)](https://github.com/glpi-project/glpi)** [![GitHub_Stars](https://img.shields.io/github/stars/glpi-project/glpi?style=social&color=white)](https://github.com/glpi-project/glpi/stargazers)  
   GPL-2.0+ open-source IT Service Management (ITSM) and asset management suite tracking hardware/software inventory, ITIL workflows, and acceptable-use compliance.
 
-- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
+- **[CISO Assistant (`intuitem/ciso-assistant-community`)](https://github.com/intuitem/ciso-assistant-community)** [![GitHub_Stars](https://img.shields.io/github/stars/intuitem/ciso-assistant-community?style=social&color=white)](https://github.com/intuitem/ciso-assistant-community/stargazers)  
   AGPL-3.0 one-stop open-source GRC platform managing IT security policies, ISO 27001 / SOC 2 / GDPR / NIST frameworks, risk registers, and compliance evidence.
 
-- **[Comply (`strongdm/comply`)](https://github.com/strongdm/comply)** [![GitHub stars](https://img.shields.io/github/stars/strongdm/comply?style=social&color=white)](https://github.com/strongdm/comply/stargazers)  
+- **[Comply (`strongdm/comply`)](https://github.com/strongdm/comply)** [![GitHub_Stars](https://img.shields.io/github/stars/strongdm/comply?style=social&color=white)](https://github.com/strongdm/comply/stargazers)  
   Apache-2.0 policy generator and compliance automation toolkit by StrongDM turning Markdown security/HR policies and YAML procedures into auditor-ready SOC 2 and ISO 27001 documentation.
 
-- **[Horilla HR (`horilla/horilla-hr`)](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HR (`horilla/horilla-hr`)](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   LGPL-2.1 self-hosted Django HRMS featuring employee onboarding workflows, IT asset handover acknowledgments, document management, and policy compliance tracking.
 
-- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   GPL-3.0 established HR management platform offering centralized employee records, configurable HR/leave policies, audit trails, and self-service portals.
 
-- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
+- **[Docassemble (`jhpyle/docassemble`)](https://github.com/jhpyle/docassemble)** [![GitHub_Stars](https://img.shields.io/github/stars/jhpyle/docassemble?style=social&color=white)](https://github.com/jhpyle/docassemble/stargazers)  
   MIT-licensed open-source guided-interview and document assembly platform used by HR and legal teams to generate customized employee handbooks, AUPs, NDAs, and signed acknowledgments.
 
-- **[Eramba (`eramba/eramba`)](https://github.com/eramba/eramba)** [![GitHub stars](https://img.shields.io/github/stars/eramba/eramba?style=social&color=white)](https://github.com/eramba/eramba/stargazers)  
+- **[Eramba (`eramba/eramba`)](https://github.com/eramba/eramba)** [![GitHub_Stars](https://img.shields.io/github/stars/eramba/eramba?style=social&color=white)](https://github.com/eramba/eramba/stargazers)  
   Open-source Governance, Risk, and Compliance (GRC) enterprise platform featuring a dedicated Policy Management portal, review schedules, employee awareness tracking, and internal audits.
 
 
@@ -169,3 +169,12 @@ Thank you for checking out **Awesome-IT-HR-Policy-Management**! If you find this
 - 🍴 **Forking** and contributing new tools or updates
 - 📢 **Sharing** it with your HR, IT, and GRC teams
 - ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)** to support ongoing maintenance
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-IT-HR-Policy-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-IT-HR-Policy-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-IT-HR-Policy-Management_growth.svg">
+  </picture>
+</a>
